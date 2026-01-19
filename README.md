@@ -1,0 +1,2 @@
+# FASTLINK-
+News blog
